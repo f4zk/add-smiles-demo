@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Smiles Dentistry — Norwalk, CA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16302B;
+    --paper:#FBF3EC;
+    --paper-deep:#F3E4D6;
+    --coral:#FF5C45;
+    --coral-deep:#E2472F;
+    --mint:#9FDDC7;
+    --gold:#F4B740;
+    --line: rgba(22,48,43,0.14);
+    --max: 1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    line-height:1.02;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-weight:600;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--coral-deep);
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  section{padding:100px 0;}
+  @media(max-width:720px){ section{padding:64px 0;} }
+
+  :focus-visible{ outline:3px solid var(--coral); outline-offset:3px; }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,243,236,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    max-width:var(--max); margin:0 auto; padding:18px 28px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .logo{
+    font-family:'Bricolage Grotesque',sans-serif;
+    font-weight:800; font-size:1.25rem;
+    display:flex; align-items:center; gap:8px;
+  }
+  .logo svg{width:26px; height:26px;}
+  .navlinks{display:flex; gap:32px; font-size:0.92rem; font-weight:500;}
+  .navlinks a{text-decoration:none; opacity:0.75; transition:opacity .2s;}
+  .navlinks a:hover{opacity:1;}
+  .nav-cta{
+    background:var(--ink); color:var(--paper);
+    padding:10px 20px; border-radius:100px;
+    font-size:0.88rem; font-weight:600; text-decoration:none;
+    white-space:nowrap;
+  }
+  @media(max-width:800px){ .navlinks{display:none;} }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:88px 0 40px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.15fr 0.85fr; gap:56px; align-items:center;
+  }
+  @media(max-width:900px){ .hero-grid{grid-template-columns:1fr;} }
+  .hero h1{
+    font-size:clamp(2.4rem, 5.4vw, 4.1rem);
+    margin:18px 0 22px;
+  }
+  .hero h1 em{
+    font-style:normal; color:var(--coral);
+    position:relative;
+  }
+  .smile-underline{
+    display:block; width:min(420px,90%); margin-top:6px;
+  }
+  .smile-underline path{
+    stroke:var(--coral);
+    stroke-width:6;
+    fill:none;
+    stroke-linecap:round;
+    stroke-dasharray:400;
+    stroke-dashoffset:400;
+    animation:draw 1.1s ease-out 0.35s forwards;
+  }
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  .hero p.lede{
+    font-size:1.15rem; max-width:46ch; color:rgba(22,48,43,0.78);
+    margin-bottom:30px;
+  }
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:15px 26px; border-radius:100px;
+    font-weight:600; font-size:0.95rem; text-decoration:none;
+    border:1px solid transparent; transition:transform .2s ease, background .2s ease;
+  }
+  .btn-primary{ background:var(--coral); color:#fff; }
+  .btn-primary:hover{ background:var(--coral-deep); transform:translateY(-2px); }
+  .btn-ghost{ border-color:var(--ink); color:var(--ink); }
+  .btn-ghost:hover{ background:var(--ink); color:var(--paper); }
+
+  .hero-art{
+    position:relative; aspect-ratio:1/1.05;
+    background:var(--ink); border-radius:28px;
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden;
+  }
+  .hero-art .arc-face{ width:62%; }
+  .hero-art .arc-face path{ stroke:var(--mint); }
+  .hero-art .arc-face circle{ fill:var(--gold); }
+  .hero-badge{
+    position:absolute; bottom:22px; left:22px; right:22px;
+    background:rgba(251,243,236,0.94);
+    border-radius:16px; padding:16px 18px;
+    display:flex; align-items:center; gap:14px;
+  }
+  .hero-badge .num{ font-family:'Bricolage Grotesque'; font-weight:800; font-size:1.6rem; color:var(--coral-deep); }
+  .hero-badge .lbl{ font-size:0.82rem; color:rgba(22,48,43,0.7); }
+
+  .stats-strip{
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:34px 0;
+  }
+  .stats-strip .wrap{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:center;
+  }
+  @media(max-width:700px){ .stats-strip .wrap{grid-template-columns:repeat(2,1fr);} }
+  .stat b{ display:block; font-family:'Bricolage Grotesque'; font-size:1.9rem; font-weight:800; }
+  .stat span{ font-size:0.82rem; color:rgba(22,48,43,0.65); }
+
+  /* ---------- ABOUT / DOCTOR ---------- */
+  .about-grid{
+    display:grid; grid-template-columns:0.8fr 1.2fr; gap:64px; align-items:center;
+  }
+  @media(max-width:900px){ .about-grid{grid-template-columns:1fr;} }
+  .doc-card{
+    background:var(--paper-deep); border-radius:24px; padding:8px;
+    position:relative;
+  }
+  .doc-photo{
+    aspect-ratio:4/5; border-radius:18px; background:linear-gradient(160deg,var(--mint),var(--ink) 120%);
+    display:flex; align-items:flex-end; padding:20px;
+  }
+  .doc-photo span{ font-family:'Bricolage Grotesque'; font-weight:800; color:#fff; font-size:1.3rem; }
+  .about-grid h2{ font-size:clamp(1.9rem,3.4vw,2.6rem); margin-bottom:18px; }
+  .about-grid p{ color:rgba(22,48,43,0.78); margin-bottom:16px; max-width:58ch; }
+  .cred-row{ display:flex; gap:22px; margin-top:26px; flex-wrap:wrap; }
+  .cred{ border-left:3px solid var(--coral); padding-left:12px; }
+  .cred b{ display:block; font-family:'Bricolage Grotesque'; font-weight:700; }
+  .cred span{ font-size:0.82rem; color:rgba(22,48,43,0.6); }
+
+  /* ---------- WHY US ---------- */
+  .why-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:2px;
+    background:var(--line); border:1px solid var(--line); border-radius:20px; overflow:hidden;
+    margin-top:40px;
+  }
+  @media(max-width:800px){ .why-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:520px){ .why-grid{grid-template-columns:1fr;} }
+  .why-cell{ background:var(--paper); padding:32px 26px; }
+  .why-cell .ico{ width:34px; height:34px; margin-bottom:16px; color:var(--coral-deep); }
+  .why-cell h3{ font-size:1.05rem; margin-bottom:6px; font-weight:700; }
+  .why-cell p{ font-size:0.9rem; color:rgba(22,48,43,0.68); }
+
+  /* ---------- SERVICES ---------- */
+  .section-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap; margin-bottom:36px;}
+  .section-head h2{ font-size:clamp(1.9rem,3.4vw,2.6rem); margin-top:10px; }
+  .section-head p{ max-width:44ch; color:rgba(22,48,43,0.72); }
+
+  .services-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  @media(max-width:960px){ .services-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:560px){ .services-grid{grid-template-columns:1fr;} }
+  .svc-card{
+    background:var(--ink); color:var(--paper);
+    border-radius:20px; padding:26px; min-height:220px;
+    display:flex; flex-direction:column; justify-content:space-between;
+    text-decoration:none; transition:transform .25s ease, background .25s ease;
+  }
+  .svc-card:hover{ transform:translateY(-6px); background:#0F241F; }
+  .svc-card .tag{ font-family:'IBM Plex Mono'; font-size:0.7rem; letter-spacing:0.1em; color:var(--mint); text-transform:uppercase; }
+  .svc-card h3{ font-size:1.3rem; margin:14px 0 8px; }
+  .svc-card p{ font-size:0.86rem; color:rgba(251,243,236,0.7); }
+  .svc-card .go{ margin-top:18px; font-size:0.85rem; font-weight:600; color:var(--coral); }
+
+  /* ---------- OFFERS ---------- */
+  .offers-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  @media(max-width:860px){ .offers-grid{grid-template-columns:1fr;} }
+  .offer-card{
+    background:var(--gold); border-radius:20px; padding:30px;
+    position:relative; overflow:hidden;
+  }
+  .offer-card.alt{ background:var(--mint); }
+  .offer-card .big{ font-family:'Bricolage Grotesque'; font-weight:800; font-size:2.4rem; }
+  .offer-card h3{ font-size:1.05rem; margin:8px 0 14px; }
+  .offer-card ul{ list-style:none; font-size:0.84rem; color:rgba(22,48,43,0.75); }
+  .offer-card li{ margin-bottom:4px; padding-left:14px; position:relative; }
+  .offer-card li::before{ content:"—"; position:absolute; left:0; }
+  .offer-exp{
+    margin-top:18px; display:inline-block; font-family:'IBM Plex Mono';
+    font-size:0.72rem; background:rgba(22,48,43,0.1); padding:6px 12px; border-radius:100px;
+  }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-track{
+    display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px;
+  }
+  .testi-track::-webkit-scrollbar{ height:6px; }
+  .testi-track::-webkit-scrollbar-thumb{ background:var(--line); border-radius:10px; }
+  .testi-card{
+    scroll-snap-align:start; flex:0 0 320px;
+    background:var(--paper-deep); border-radius:20px; padding:26px;
+  }
+  .testi-card p{ font-size:0.95rem; margin-bottom:20px; }
+  .testi-who{ display:flex; align-items:center; gap:12px; }
+  .avatar{
+    width:38px; height:38px; border-radius:50%; background:var(--coral);
+    color:#fff; display:flex; align-items:center; justify-content:center;
+    font-family:'Bricolage Grotesque'; font-weight:700; font-size:0.9rem;
+  }
+  .testi-who b{ font-size:0.88rem; }
+
+  /* ---------- INSURANCE ---------- */
+  .insure-row{
+    display:flex; gap:14px; flex-wrap:wrap; margin-top:30px;
+  }
+  .insure-pill{
+    border:1px solid var(--line); border-radius:100px; padding:10px 20px;
+    font-size:0.86rem; font-weight:600; background:var(--paper);
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact{ background:var(--ink); color:var(--paper); border-radius:28px; margin:0 28px; padding:64px 48px; }
+  @media(max-width:720px){ .contact{ margin:0 14px; padding:44px 24px; } }
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+  @media(max-width:860px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact h2{ font-size:clamp(1.9rem,3.4vw,2.5rem); margin-bottom:16px; color:var(--paper); }
+  .contact p.lede{ color:rgba(251,243,236,0.72); max-width:42ch; margin-bottom:28px; }
+  .cinfo{ display:flex; flex-direction:column; gap:16px; margin-bottom:28px; }
+  .cinfo div b{ display:block; font-size:0.75rem; color:var(--mint); font-family:'IBM Plex Mono'; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:3px;}
+  .cinfo div a, .cinfo div span{ font-size:1rem; text-decoration:none; }
+  .map-embed{ border-radius:16px; overflow:hidden; border:0; width:100%; height:220px; }
+
+  .form-card{ background:rgba(251,243,236,0.06); border:1px solid rgba(251,243,236,0.16); border-radius:20px; padding:26px; }
+  .form-card input, .form-card textarea{
+    width:100%; background:rgba(251,243,236,0.08); border:1px solid rgba(251,243,236,0.2);
+    color:var(--paper); border-radius:10px; padding:12px 14px; margin-bottom:12px;
+    font-family:'Inter'; font-size:0.92rem;
+  }
+  .form-card input::placeholder, .form-card textarea::placeholder{ color:rgba(251,243,236,0.45); }
+  .form-card button{
+    width:100%; background:var(--coral); color:#fff; border:0; border-radius:10px;
+    padding:14px; font-weight:700; font-size:0.95rem; cursor:pointer; transition:background .2s;
+  }
+  .form-card button:hover{ background:var(--coral-deep); }
+
+  footer{ padding:48px 0 30px; }
+  .foot-wrap{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-size:0.85rem; color:rgba(22,48,43,0.6); }
+
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <svg viewBox="0 0 24 24"><path d="M3 13c3 4 6 5 9 5s6-1 9-5" stroke="#FF5C45" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      Add&nbsp;Smiles
+    </div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#offers">Offers</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="tel:5622046366">(562) 204-6366</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Family &amp; Cosmetic Dentistry · Norwalk, CA</div>
+      <h1>Dentistry that puts you<br><em>at ease</em>, not on edge.</h1>
+      <svg class="smile-underline" viewBox="0 0 400 40"><path d="M10 8 C 100 45, 300 45, 390 8"/></svg>
+      <p class="lede">Trusted, modern dental care for the whole family since 2007 — led by Dr. Aditi Pampaniya, with flexible access including Medi-Cal and Denti-Cal.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Book an appointment</a>
+        <a class="btn btn-ghost" href="tel:5622046366">Call (562) 204-6366</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg class="arc-face" viewBox="0 0 200 200">
+        <circle cx="60" cy="80" r="7"/><circle cx="140" cy="80" r="7"/>
+        <path d="M50 120 C 90 165, 110 165, 150 120" stroke-width="8" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="hero-badge">
+        <span class="num">18+</span>
+        <span class="lbl">years caring for smiles in Norwalk, CA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="wrap">
+    <div class="stat"><b>2007</b><span>Serving Norwalk since</span></div>
+    <div class="stat"><b>$49</b><span>New patient exam + X-ray</span></div>
+    <div class="stat"><b>3+</b><span>Languages spoken in-office</span></div>
+    <div class="stat"><b>Medi-Cal</b><span>&amp; Denti-Cal accepted</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid reveal">
+    <div class="doc-card">
+      <div class="doc-photo"><span>Dr. Aditi Pampaniya, DDS</span></div>
+    </div>
+    <div>
+      <div class="eyebrow">Meet your dentist</div>
+      <h2>Care that's thorough, unhurried, and easy to trust.</h2>
+      <p>Dr. Aditi Pampaniya earned her DDS license from the California Dental Board in 2006 and completed further coursework at UCLA to meet the state's licensing requirements. Since 2007, she's built Add Smiles into a practice families in Norwalk, Artesia, and Cerritos return to for routine cleanings and bigger treatment plans alike.</p>
+      <p>Every visit starts with a clear explanation of what's going on and what it costs — no surprises, no rushed appointments.</p>
+      <div class="cred-row">
+        <div class="cred"><b>DDS, 2006</b><span>California Dental Board</span></div>
+        <div class="cred"><b>UCLA</b><span>Continuing education</span></div>
+        <div class="cred"><b>Multilingual</b><span>Team &amp; care</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap reveal" style="margin-top:80px;">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Why patients stay</div>
+        <h2>Six reasons families keep coming back.</h2>
+      </div>
+    </div>
+    <div class="why-grid">
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5a4 4 0 018 0v2"/></svg><h3>Comfortable office</h3><p>A space designed to feel calm, not clinical.</p></div>
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><h3>Affordable dentistry</h3><p>Transparent pricing and flexible payment options.</p></div>
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-4.35-9.5-8.5C.6 8.5 3 5 6.5 5c2 0 3.5 1.5 5.5 3.5C14 6.5 15.5 5 17.5 5 21 5 23.4 8.5 21.5 12.5 19 16.65 12 21 12 21z"/></svg><h3>Putting patients at ease</h3><p>Every step is explained before it happens.</p></div>
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M4 12h16M4 18h10"/></svg><h3>Multilingual team</h3><p>Care delivered in the language you're most comfortable in.</p></div>
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 6 1-4.5 4.5L18 20l-6-3-6 3 1.5-6.5L3 9l6-1z"/></svg><h3>Built on trust</h3><p>Long-term relationships, not one-off visits.</p></div>
+      <div class="why-cell"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 20h5v-1a4 4 0 00-3-3.87M9 20H4v-1a4 4 0 013-3.87m5-8.13a4 4 0 110 8 4 4 0 010-8z"/></svg><h3>Family dental care</h3><p>From first molar to first crown, one practice for everyone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">What we treat</div>
+        <h2>Services built around your whole smile.</h2>
+      </div>
+      <p>State-of-the-art care, from routine checkups to more complex treatment — with pricing explained upfront.</p>
+    </div>
+    <div class="services-grid">
+      <a class="svc-card" href="#">
+        <div><span class="tag">Everyday care</span><h3>General Dentistry</h3><p>Exams, fillings, and the everyday care that keeps small problems small.</p></div>
+        <span class="go">Learn more →</span>
+      </a>
+      <a class="svc-card" href="#">
+        <div><span class="tag">Stay ahead of it</span><h3>Preventive Care</h3><p>Cleanings and screenings designed to catch issues before they start.</p></div>
+        <span class="go">Learn more →</span>
+      </a>
+      <a class="svc-card" href="#">
+        <div><span class="tag">Change how you smile</span><h3>Cosmetic Dentistry</h3><p>Whitening, bonding, and veneers for a smile you're proud to show.</p></div>
+        <span class="go">Learn more →</span>
+      </a>
+      <a class="svc-card" href="#">
+        <div><span class="tag">Protect your gums</span><h3>Periodontal Treatment</h3><p>Specialized gum care for healthier teeth over the long run.</p></div>
+        <span class="go">Learn more →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="offers">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Limited-time</div>
+        <h2>Current offers</h2>
+      </div>
+    </div>
+    <div class="offers-grid">
+      <div class="offer-card">
+        <div class="big">20% OFF</div>
+        <h3>Whitening &amp; take-home trays</h3>
+        <ul><li>Requires absence of gum disease</li><li>Not valid with insurance or other offers</li><li>Present coupon at appointment</li></ul>
+        <span class="offer-exp">Valid through 07/31/2026</span>
+      </div>
+      <div class="offer-card alt">
+        <div class="big">$49</div>
+        <h3>New patient special</h3>
+        <ul><li>Dental exam &amp; X-ray</li><li>Intraoral photograph</li><li>Free hygiene kit</li></ul>
+        <span class="offer-exp">Valid through 07/31/2026</span>
+      </div>
+      <div class="offer-card">
+        <div class="big">20% OFF</div>
+        <h3>Dental implants</h3>
+        <ul><li>Requires absence of gum disease</li><li>Not valid with insurance or other offers</li><li>Present coupon at appointment</li></ul>
+        <span class="offer-exp">Valid through 07/31/2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">In their words</div>
+        <h2>What patients say</h2>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="testi-track">
+      <div class="testi-card"><p>"The office felt modern and welcoming, and the team made a routine cleaning genuinely stress-free."</p><div class="testi-who"><div class="avatar">P</div><b>Parth P.</b></div></div>
+      <div class="testi-card"><p>"As a new patient I appreciated how clearly my treatment was explained before anything started."</p><div class="testi-who"><div class="avatar">M</div><b>Michelle E.</b></div></div>
+      <div class="testi-card"><p>"Caring and professional from the moment I walked in — I felt respected the whole visit."</p><div class="testi-who"><div class="avatar">L</div><b>L. W.</b></div></div>
+      <div class="testi-card"><p>"Dr. Aditi genuinely listens and takes her time — you can tell she pays attention."</p><div class="testi-who"><div class="avatar">N</div><b>Nilesh R.</b></div></div>
+      <div class="testi-card"><p>"A noticeable difference in how my teeth feel — I've been telling everyone I know."</p><div class="testi-who"><div class="avatar">D</div><b>Doug M.</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="eyebrow">Insurance &amp; payment</div>
+    <h2 style="margin-top:10px; font-size:clamp(1.6rem,2.6vw,2.1rem);">All major PPO plans accepted</h2>
+    <div class="insure-row">
+      <span class="insure-pill">Medi-Cal</span>
+      <span class="insure-pill">Denti-Cal</span>
+      <span class="insure-pill">Most PPO plans</span>
+      <span class="insure-pill">CareCredit financing</span>
+      <span class="insure-pill">Cash &amp; card</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact reveal">
+    <div class="contact-grid">
+      <div>
+        <div class="eyebrow" style="color:var(--mint);">Get in touch</div>
+        <h2>Schedule your visit</h2>
+        <p class="lede">Fill out the form, or reach us directly — we're happy to help you find a time that works.</p>
+        <div class="cinfo">
+          <div><b>Phone</b><a href="tel:5622046366">(562) 204-6366</a></div>
+          <div><b>Email</b><a href="mailto:info@addsmiles.com">info@addsmiles.com</a></div>
+          <div><b>Address</b><span>14523 Pioneer Blvd, Norwalk, CA 90650</span></div>
+        </div>
+        <iframe class="map-embed" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.645673726011!2d-118.0831191!3d33.898778199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dd2d1a46b25a95%3A0x7e1b4dd5cb3f3642!2sAdd%20Smiles%20Dentistry!5e0!3m2!1sen!2sin!4v1715846874438!5m2!1sen!2sin"></iframe>
+      </div>
+      <div class="form-card">
+        <input type="text" placeholder="Full name">
+        <input type="email" placeholder="Email address">
+        <input type="tel" placeholder="Phone number">
+        <textarea rows="4" placeholder="What can we help with?"></textarea>
+        <button type="button">Request appointment</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-wrap">
+    <span>© 2026 Add Smiles Dentistry — 14523 Pioneer Blvd, Norwalk, CA 90650</span>
+    <span>Design concept for review — not the live site</span>
+  </div>
+</footer>
+
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  els.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
